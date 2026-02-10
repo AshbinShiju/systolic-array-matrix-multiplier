@@ -1,0 +1,60 @@
+
+  -----------------------------------------------------------------------------
+  Report Summary
+  -----------------------------------------------------------------------------
+  Product Info
+    Name    : VC Static Master Shell
+    Version : W-2024.09-SP1-1 -- Jan 17, 2025
+
+  Report Info
+    Created : Feb 09, 2026  16:17:05
+
+    TopLevelModule: Systolic_array_4x4
+
+  -----------------------------------------------------------------------------
+  Management Summary
+  -----------------------------------------------------------------------------
+  Stage             Family      Fatals    Errors  Warnings     Infos
+  -----             --------  --------  --------  --------  --------
+  LANGUAGE_CHECK    CODING           0         0         0         1
+  STRUCTURAL_CHECK  CODING           0         0         0         1
+  -----             --------  --------  --------  --------  --------
+  Total                              0         0         0         2
+
+
+  -----------------------------------------------------------------------------
+  Tree Summary
+  -----------------------------------------------------------------------------
+  Severity  Stage             Tag                  Count
+  --------  -----             -------------------  -----
+  info      LANGUAGE_CHECK    ReportPortInfo-ML        1
+  info      STRUCTURAL_CHECK  RegInputOutput-ML        1
+  --------  -----             -------------------  -----
+  Total                                                2
+
+
+
+  -----------------------------------------------------------------------------
+  RegInputOutput-ML  (1 info/0 waived)
+  -----------------------------------------------------------------------------
+  Tag                 : RegInputOutput-ML
+  Description         : Port '[Signal]' is not registered [Hierarchy: '[DesignObjHierarchy]']
+  Violation           : Lint:1
+  Goal                : lint_rtl
+  FileName            : ./Systolic_array_4x4.v
+  LineNumber          : 140
+  Statement           :             Active <= 1;
+  Signal              : start
+  Module              : Systolic_array_4x4
+  DesignObjHierarchy  : Systolic_array_4x4
+
+  -----------------------------------------------------------------------------
+  ReportPortInfo-ML  (1 info/0 waived)
+  -----------------------------------------------------------------------------
+  Tag           : ReportPortInfo-ML
+  Description   : Port Information for top design unit has been generated. For details see report ReportPortInfo.rpt
+  Violation     : Lint:2
+  Goal          : lint_rtl
+  FileName      : /home/user07/Desktop/LAB/LINT_labs_BC/Lab4/vcst_rtdb/.internal/spyglass/vc_lint0/Systolic_array_4x4/VC_GOAL0/spyglass_reports/morelint/ReportPortInfo
+  LineNumber    : 1
+  Statement     : #     Comment          : Report Top Level Module Port Info
